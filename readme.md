@@ -39,8 +39,8 @@ Clone Repository
 
 Clone repository dari GitHub:
 
-git clone 
-cd REPOSITORY
+git clone https://github.com/txd4sec/FbCreate
+cd FbCreate
 
 ---
 
@@ -48,7 +48,8 @@ Run Program
 
 Jalankan program dengan:
 
-python main1.py
+python FbCaadmin
+.py
 
 ---
 
@@ -63,4 +64,5 @@ Saat pertama kali dijalankan:
 token.key
 
 3. Token harus diaktivasi oleh admin
+
 4. kirim token anda ke admin untuk aktivasi 
